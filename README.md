@@ -1,6 +1,6 @@
 <div>
   <a href="https://github.com/stLmpp">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=stLmpp&layout=compact&langs_count=8&theme=react"  alt="Top languages"/>
+    <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=stLmpp&layout=compact&langs_count=8&theme=react"  alt="Top languages"/>
   </a>
 </div>
 
